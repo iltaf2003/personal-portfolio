@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iltaf Ali - Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Particle Background -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Iltaf Ali</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span class="typing-text">Iltaf Ali</span></h1>
+            <p class="subtitle">AI/ML Developer | Full-Stack Web Developer | Problem Solver</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                <a href="#projects" class="btn btn-secondary">View My Work</a>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/iltaf2003" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/iltaf-ali-1b306b325" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="mailto:iltafali2000@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="tel:+916290160968"><i class="fas fa-phone"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a B.Tech CSE (AI/ML) graduate from Brainware University with a passion for building intelligent and user-centric solutions. My journey spans across machine learning, full-stack web development, and AI systems.</p>
+                    <p>Currently interning at CodeAlpha as a Full Stack Development Intern, I'm continuously expanding my skills in modern web technologies and ML frameworks. I'm passionate about leveraging data-driven approaches to solve real-world problems.</p>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <strong>Location:</strong> Belurmath, Howrah, West Bengal
+                        </div>
+                        <div class="info-item">
+                            <strong>Email:</strong> <a href="mailto:iltafali2000@gmail.com">iltafali2000@gmail.com</a>
+                        </div>
+                        <div class="info-item">
+                            <strong>Phone:</strong> <a href="tel:+916290160968">+91-6290160968</a>
+                        </div>
+                        <div class="info-item">
+                            <strong>CGPA:</strong> 7.95 / 10.0
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Java</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Web Technologies</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Node.js</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Machine Learning</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">Random Forest</span>
+                        <span class="skill-tag">Deep Learning</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Databases & Tools</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">Git/GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>AI-Based Disaster Management Alert System</h3>
+                        <div class="project-icons">
+                            <i class="fab fa-github"></i>
+                        </div>
+                    </div>
+                    <p class="project-description">Built an ML system to predict flood risk from weather parameters with high accuracy using Random Forest classifier. Integrated OpenWeather API for real-time weather data ingestion.</p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Machine Learning</span>
+                        <span>Random Forest</span>
+                        <span>API Integration</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>To-Do List Web Application</h3>
+                        <div class="project-icons">
+                            <a href="https://github.com/iltaf2003/To-Do-List-Web-App" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <p class="project-description">Developed a fully responsive task management app with features including task creation, editing, deletion, and progress tracking. Implemented persistent data storage using LocalStorage API.</p>
+                    <div class="project-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>LocalStorage</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3>Personal Portfolio Website</h3>
+                        <div class="project-icons">
+                            <a href="https://github.com/iltaf2003/personal-portfolio" target="_blank"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <p class="project-description">Developed a responsive personal portfolio website with modern design principles, optimized for cross-device compatibility. Features dark UI, animations, and smooth scrolling.</p>
+                    <div class="project-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>Responsive Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>B.Tech – Computer Science & Engineering (AI/ML)</h3>
+                        <p class="institution">Brainware University, Kolkata</p>
+                        <p class="duration">2022 – 2026</p>
+                        <p class="details">CGPA: 7.95 / 10.0</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Higher Secondary (Class XII – Science)</h3>
+                        <p class="institution">S.T.S.V International School, CBSE</p>
+                        <p class="duration">Completed 2021</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Matriculation (Class X)</h3>
+                        <p class="institution">Devaki Memorial School, ICSE</p>
+                        <p class="duration">Completed 2018</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Internship Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Full Stack Development Intern</h3>
+                        <p class="company">CodeAlpha (Remote)</p>
+                        <p class="duration">June 2026 – Present</p>
+                        <ul class="experience-list">
+                            <li>Selected for a one-month intensive internship focused on full-stack web development</li>
+                            <li>Developing and deploying web applications using HTML, CSS, JavaScript, React.js, and Node.js</li>
+                            <li>Collaborating on real-world projects following industry best practices in version control and agile workflows</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>AI/ML & Deep Learning Intern</h3>
+                        <p class="company">Intel Unnati Program – EdGate Technologies</p>
+                        <p class="duration">July 2025 – August 2025</p>
+                        <ul class="experience-list">
+                            <li>Completed 45-hour structured training program on Artificial Intelligence, Machine Learning, and Deep Learning</li>
+                            <li>Gained practical exposure to supervised learning, neural networks, and real-world AI applications</li>
+                            <li>Worked with Python-based ML libraries including Scikit-learn, NumPy, and Pandas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="certifications">
+        <div class="container">
+            <h2 class="section-title">Certifications & Training</h2>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <i class="fas fa-certificate"></i>
+                    <h3>Artificial Intelligence, Machine Learning & Deep Learning</h3>
+                    <p>Intel Unnati Program (EdGate Technologies & Brainware University)</p>
+                    <p class="cert-duration">July–August 2025 | 45 Hours</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <p>I'm always open to new opportunities and collaborations. Feel free to reach out!</p>
+                <div class="contact-methods">
+                    <a href="mailto:iltafali2000@gmail.com" class="contact-method">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>iltafali2000@gmail.com</p>
+                        </div>
+                    </a>
+                    <a href="tel:+916290160968" class="contact-method">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91-6290160968</p>
+                        </div>
+                    </a>
+                    <a href="https://linkedin.com/in/iltaf-ali-1b306b325" target="_blank" class="contact-method">
+                        <i class="fab fa-linkedin"></i>
+                        <div>
+                            <h4>LinkedIn</h4>
+                            <p>Connect with me</p>
+                        </div>
+                    </a>
+                    <a href="https://github.com/iltaf2003" target="_blank" class="contact-method">
+                        <i class="fab fa-github"></i>
+                        <div>
+                            <h4>GitHub</h4>
+                            <p>View my projects</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Iltaf Ali. All rights reserved. | Made with <span class="heart">❤</span> using HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
